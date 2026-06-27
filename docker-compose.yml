@@ -1,0 +1,7 @@
+services:
+  web-profil:
+    image: web-lokal:v1
+    container_name: web_profil_container
+    ports:
+      - "8084:80"
+    restart: always
